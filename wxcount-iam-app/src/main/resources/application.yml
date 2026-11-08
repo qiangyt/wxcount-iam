@@ -1,0 +1,86 @@
+#
+# Copyright (c) 2026 Yiting Qiang
+# SPDX-License-Identifier: MPL-2.0
+#
+
+spring:
+  application:
+    name: wxcount-iam-app
+  autoconfigure:
+    exclude:
+
+      - org.springframework.boot.webmvc.autoconfigure.error.ErrorMvcAutoConfiguration
+
+      - com.wxcount.framework.infra.redis.RedisLettuceAutoConfiguration
+      - com.wxcount.framework.event.EventBroadcastAutoConfiguration
+      - com.wxcount.framework.infra.es.ElasticsearchAutoConfiguration
+      - com.wxcount.framework.infra.llm.LlmAutoConfiguration
+      - com.wxcount.framework.infra.minio.MinioAutoConfiguration
+
+  datasource:
+
+    url: jdbc:postgresql://${WXCOUNT_IAM_PG_HOST:127.0.0.1}:${WXCOUNT_IAM_PG_PORT:25433}/${WXCOUNT_IAM_PG_DB:wxcount_iam}${WXCOUNT_IAM_PG_PARAMS:}
+    username: ${WXCOUNT_IAM_PG_USER:wxcount_iam}
+    password: ${WXCOUNT_IAM_PG_PASSWORD:wxcount_iam_dev}
+    hikari:
+
+      maximum-pool-size: 20
+      minimum-idle: 20
+  flyway:
+
+    locations: classpath:db/migration/shared
+
+    table: flyway_schema_history
+  jpa:
+
+    open-in-view: false
+    properties:
+      hibernate:
+        type:
+
+          json_format_mapper: jackson3
+        jdbc:
+          time_zone: UTC
+
+management:
+  health:
+    elasticsearch:
+
+      enabled: false
+  tracing:
+    export:
+      otlp:
+
+        enabled: false
+  otlp:
+    metrics:
+      export:
+
+        enabled: false
+
+wxcount:
+  i18n:
+
+    additional-basenames: i18n/wxcount-iam-messages
+  iam:
+    security:
+      jwt:
+
+        secret-key: ${WXCOUNT_IAM_JWT_SECRET:tangka-dev-jwt-secret-32bytes-minimum!!}
+    idp:
+
+      jwk-file: ${WXCOUNT_IAM_IDP_JWK_FILE:conf/idp-ed25519.pem}
+    acl:
+      kb-category-view:
+
+        enabled: ${WXCOUNT_IAM_ACL_KB_CATEGORY_VIEW_ENABLED:false}
+        tangka-base-url: ${WXCOUNT_IAM_ACL_KB_CATEGORY_VIEW_TANGKA_BASE_URL:}
+  tenant:
+    routing:
+
+      enabled: false
+  event:
+    transport:
+      rabbitmq:
+
+        uri: ${WXCOUNT_IAM_RABBIT_URI}

@@ -1,0 +1,150 @@
+#
+# Copyright (c) 2026 Yiting Qiang
+# SPDX-License-Identifier: MPL-2.0
+#
+
+name: ${WXCOUNT_IAM_COMPOSE_PROJECT:-wxcount-iam}
+
+services:
+
+  pg:
+    image: ${POSTGRES_IMAGE:?missing POSTGRES_IMAGE}
+    container_name: ${WXCOUNT_IAM_PG_CONTAINER:-wxcount-iam-pg}
+    environment:
+      POSTGRES_USER: wxcount_iam
+
+      POSTGRES_PASSWORD: ${WXCOUNT_IAM_PG_PASSWORD:-wxcount_iam_dev}
+      POSTGRES_DB: wxcount_iam
+    ports:
+
+      - "${WXCOUNT_IAM_PG_HOST_PORT:-25433}:5432"
+
+    healthcheck:
+
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U wxcount_iam -d wxcount_iam"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  rabbitmq:
+    image: ${RABBITMQ_IMAGE:?missing RABBITMQ_IMAGE}
+    container_name: ${WXCOUNT_IAM_RABBIT_CONTAINER:-wxcount-iam-rabbitmq}
+    hostname: rabbitmq
+    environment:
+
+      RABBITMQ_DEFAULT_USER: ${WXCOUNT_IAM_RABBIT_ADMIN_USER:-wxcount-iam-admin}
+      RABBITMQ_DEFAULT_PASS: ${WXCOUNT_IAM_RABBIT_ADMIN_PASSWORD:-wxcount_iam_dev}
+    ports:
+      - "${WXCOUNT_IAM_RABBIT_MGMT_PORT:-25673}:15672"
+
+    volumes:
+
+      - ./rabbitmq.conf:/etc/rabbitmq/rabbitmq.conf:ro
+
+      - rabbitmq-data:/var/lib/rabbitmq
+    healthcheck:
+
+      test: ["CMD-SHELL", "rabbitmq-diagnostics -q check_running"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 90s
+
+  wxcount-iam-init:
+    image: ${RABBITMQ_IMAGE:?missing RABBITMQ_IMAGE}
+    container_name: ${WXCOUNT_IAM_INIT_CONTAINER:-wxcount-iam-init}
+    restart: "no"
+    depends_on:
+      rabbitmq: { condition: service_healthy }
+
+    user: "999:999"
+    environment:
+
+      WXCOUNT_IAM_RABBIT_PASSWORD: ${WXCOUNT_IAM_RABBIT_PASSWORD:?missing WXCOUNT_IAM_RABBIT_PASSWORD}
+    volumes:
+
+      - rabbitmq-data:/var/lib/rabbitmq:ro
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - >-
+        set -eu
+
+        CTL="rabbitmqctl -n rabbit@rabbitmq"
+
+        $$CTL -q list_vhosts | grep -qx wxcount_iam || $$CTL add_vhost wxcount_iam
+
+        if $$CTL -q list_users | cut -f1 | grep -qx wxcount-iam; then $$CTL change_password wxcount-iam "$$WXCOUNT_IAM_RABBIT_PASSWORD"; else $$CTL add_user wxcount-iam "$$WXCOUNT_IAM_RABBIT_PASSWORD"; fi
+
+        $$CTL set_permissions -p wxcount_iam wxcount-iam ".*" ".*" ".*"
+
+        $$CTL authenticate_user wxcount-iam "$$WXCOUNT_IAM_RABBIT_PASSWORD" > /dev/null
+
+        echo "[wxcount-iam-init] vhost wxcount_iam + 专用账号 wxcount-iam 就位"
+
+  app:
+    image: ${WXCOUNT_IAM_APP_IMAGE:?missing WXCOUNT_IAM_APP_IMAGE}
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    container_name: ${WXCOUNT_IAM_APP_CONTAINER:-wxcount-iam-app}
+    depends_on:
+      pg: { condition: service_healthy }
+      rabbitmq: { condition: service_healthy }
+      wxcount-iam-init: { condition: service_completed_successfully }
+    extra_hosts:
+
+      - "host.docker.internal:host-gateway"
+    environment:
+
+      WXCOUNT_IAM_PG_HOST: ${WXCOUNT_IAM_PG_HOST:-pg}
+      WXCOUNT_IAM_PG_PORT: ${WXCOUNT_IAM_PG_PORT:-5432}
+      WXCOUNT_IAM_PG_DB: ${WXCOUNT_IAM_PG_DB:-wxcount_iam}
+      WXCOUNT_IAM_PG_USER: ${WXCOUNT_IAM_PG_USER:-wxcount_iam}
+
+      WXCOUNT_IAM_PG_PASSWORD: ${WXCOUNT_IAM_PG_PASSWORD:-wxcount_iam_dev}
+
+      WXCOUNT_IAM_PG_PARAMS: ${WXCOUNT_IAM_PG_PARAMS:-}
+
+      SPRING_FLYWAY_TABLE: ${SPRING_FLYWAY_TABLE:-flyway_schema_history}
+
+      WXCOUNT_IAM_JWT_SECRET: ${WXCOUNT_IAM_JWT_SECRET:-tangka-dev-jwt-secret-32bytes-minimum!!}
+
+      SPRING_PROFILES_ACTIVE: ${SPRING_PROFILES_ACTIVE:-dev}
+
+      WXCOUNT_IAM_IDP_ACCESS_TOKEN_TTL_SECONDS: ${WXCOUNT_IAM_IDP_ACCESS_TOKEN_TTL_SECONDS:-900}
+
+      WXCOUNT_HATCHET_ENABLED: ${WXCOUNT_HATCHET_ENABLED:-false}
+      WXCOUNT_HATCHET_HOST: ${WXCOUNT_HATCHET_HOST:-}
+      WXCOUNT_HATCHET_PORT: ${WXCOUNT_HATCHET_PORT:-7077}
+      WXCOUNT_HATCHET_TOKEN: ${WXCOUNT_HATCHET_TOKEN:-}
+      WXCOUNT_HATCHET_TENANT_ID: ${WXCOUNT_HATCHET_TENANT_ID:-}
+      WXCOUNT_HATCHET_TLS_ENABLED: ${WXCOUNT_HATCHET_TLS_ENABLED:-false}
+      WXCOUNT_HATCHET_WORKER_NAME: ${WXCOUNT_HATCHET_WORKER_NAME:-wxcount-iam}-worker
+
+      WXCOUNT_IAM_RABBIT_URI: amqp://wxcount-iam:${WXCOUNT_IAM_RABBIT_PASSWORD:?missing WXCOUNT_IAM_RABBIT_PASSWORD}@rabbitmq:5672/wxcount_iam
+
+      WXCOUNT_IAM_IDP_JWK_FILE: /data/idp/idp-ed25519.pem
+
+      WXCOUNT_IAM_ACL_KB_CATEGORY_VIEW_ENABLED: ${WXCOUNT_IAM_ACL_KB_CATEGORY_VIEW_ENABLED:-true}
+      WXCOUNT_IAM_ACL_KB_CATEGORY_VIEW_TANGKA_BASE_URL: ${WXCOUNT_IAM_ACL_KB_CATEGORY_VIEW_TANGKA_BASE_URL:-http://host.docker.internal:8080}
+
+      WXCOUNT_IAM_PLATFORM_ADMIN_BOOTSTRAP_USERNAME: ${WXCOUNT_IAM_PLATFORM_ADMIN_BOOTSTRAP_USERNAME:-superadmin}
+      WXCOUNT_IAM_PLATFORM_ADMIN_BOOTSTRAP_EMAIL: ${WXCOUNT_IAM_PLATFORM_ADMIN_BOOTSTRAP_EMAIL:-superadmin@tangka.com}
+      WXCOUNT_IAM_PLATFORM_ADMIN_BOOTSTRAP_PASSWORD: ${WXCOUNT_IAM_PLATFORM_ADMIN_BOOTSTRAP_PASSWORD:?missing WXCOUNT_IAM_PLATFORM_ADMIN_BOOTSTRAP_PASSWORD}
+    volumes:
+      - idp-jwk:/data/idp
+    ports:
+      - "${WXCOUNT_IAM_APP_PORT:-28080}:28080"
+    healthcheck:
+
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:28080/actuator/health"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+      start_period: 90s
+
+volumes:
+
+  rabbitmq-data:
+
+  idp-jwk:
