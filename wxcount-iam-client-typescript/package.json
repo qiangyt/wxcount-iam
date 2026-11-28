@@ -1,5 +1,5 @@
 {
-  "name": "@wxcount/iam-client",
+  "name": "wxcount-iam-client",
   "version": "0.4.4",
   "private": false,
   "type": "module",
