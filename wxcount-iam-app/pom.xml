@@ -200,13 +200,6 @@
 
         <dependency>
             <groupId>com.wxcount</groupId>
-            <artifactId>wxcount-framework-test</artifactId>
-            <version>${wxcount-framework.version}</version>
-            <scope>test</scope>
-        </dependency>
-
-        <dependency>
-            <groupId>com.wxcount</groupId>
             <artifactId>kailash-sdk</artifactId>
             <version>${kailash.version}</version>
             <scope>test</scope>
