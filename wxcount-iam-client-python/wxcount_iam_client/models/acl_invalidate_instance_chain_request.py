@@ -1,6 +1,8 @@
+  # noqa: E501
+
 from __future__ import annotations
 import pprint
-import re
+import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field, StrictStr
@@ -11,7 +13,7 @@ from typing_extensions import Self
 from pydantic_core import to_jsonable_python
 
 class AclInvalidateInstanceChainRequest(BaseModel):
-
+     # noqa: E501
     new_ancestor_ids: Optional[List[StrictStr]] = Field(default=None, alias="newAncestorIds")
     old_ancestor_ids: Optional[List[StrictStr]] = Field(default=None, alias="oldAncestorIds")
     resource_type: Annotated[str, Field(min_length=1, strict=True)] = Field(alias="resourceType")

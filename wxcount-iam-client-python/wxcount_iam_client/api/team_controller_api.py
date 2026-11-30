@@ -1,3 +1,5 @@
+  # noqa: E501
+
 import warnings
 from pydantic import validate_call, Field, StrictFloat, StrictStr, StrictInt
 from typing import Any, Dict, List, Optional, Tuple, Union
@@ -42,6 +44,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> MemberResponse:
+         # noqa: E501
 
         _param = self._add_member_endpoint_serialize(
             id=id,
@@ -83,6 +86,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[MemberResponse]:
+         # noqa: E501
 
         _param = self._add_member_endpoint_serialize(
             id=id,
@@ -124,6 +128,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._add_member_endpoint_serialize(
             id=id,
@@ -228,6 +233,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> List[TeamResponse]:
+         # noqa: E501
 
         _param = self._children_serialize(
             id=id,
@@ -267,6 +273,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[List[TeamResponse]]:
+         # noqa: E501
 
         _param = self._children_serialize(
             id=id,
@@ -306,6 +313,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._children_serialize(
             id=id,
@@ -392,6 +400,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> TeamResponse:
+         # noqa: E501
 
         _param = self._create1_serialize(
             team_create_request=team_create_request,
@@ -431,6 +440,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[TeamResponse]:
+         # noqa: E501
 
         _param = self._create1_serialize(
             team_create_request=team_create_request,
@@ -470,6 +480,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._create1_serialize(
             team_create_request=team_create_request,
@@ -569,6 +580,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> None:
+         # noqa: E501
 
         _param = self._delete_serialize(
             id=id,
@@ -608,6 +620,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[None]:
+         # noqa: E501
 
         _param = self._delete_serialize(
             id=id,
@@ -647,6 +660,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._delete_serialize(
             id=id,
@@ -726,6 +740,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> List[TeamResponse]:
+         # noqa: E501
 
         _param = self._descendants_serialize(
             id=id,
@@ -765,6 +780,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[List[TeamResponse]]:
+         # noqa: E501
 
         _param = self._descendants_serialize(
             id=id,
@@ -804,6 +820,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._descendants_serialize(
             id=id,
@@ -890,6 +907,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> TeamResponse:
+         # noqa: E501
 
         _param = self._get_serialize(
             id=id,
@@ -929,6 +947,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[TeamResponse]:
+         # noqa: E501
 
         _param = self._get_serialize(
             id=id,
@@ -968,6 +987,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._get_serialize(
             id=id,
@@ -1054,6 +1074,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> List[MemberResponse]:
+         # noqa: E501
 
         _param = self._members_serialize(
             id=id,
@@ -1093,6 +1114,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[List[MemberResponse]]:
+         # noqa: E501
 
         _param = self._members_serialize(
             id=id,
@@ -1132,6 +1154,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._members_serialize(
             id=id,
@@ -1219,6 +1242,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> None:
+         # noqa: E501
 
         _param = self._move_serialize(
             id=id,
@@ -1260,6 +1284,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[None]:
+         # noqa: E501
 
         _param = self._move_serialize(
             id=id,
@@ -1301,6 +1326,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._move_serialize(
             id=id,
@@ -1399,6 +1425,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> None:
+         # noqa: E501
 
         _param = self._remove_member_endpoint_serialize(
             id=id,
@@ -1440,6 +1467,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[None]:
+         # noqa: E501
 
         _param = self._remove_member_endpoint_serialize(
             id=id,
@@ -1481,6 +1509,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._remove_member_endpoint_serialize(
             id=id,
@@ -1565,6 +1594,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> None:
+         # noqa: E501
 
         _param = self._set_primary_endpoint_serialize(
             id=id,
@@ -1606,6 +1636,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[None]:
+         # noqa: E501
 
         _param = self._set_primary_endpoint_serialize(
             id=id,
@@ -1647,6 +1678,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._set_primary_endpoint_serialize(
             id=id,
@@ -1729,6 +1761,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> List[TeamTreeNodeResponse]:
+         # noqa: E501
 
         _param = self._tree_serialize(
             _request_auth=_request_auth,
@@ -1766,6 +1799,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[List[TeamTreeNodeResponse]]:
+         # noqa: E501
 
         _param = self._tree_serialize(
             _request_auth=_request_auth,
@@ -1803,6 +1837,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._tree_serialize(
             _request_auth=_request_auth,
@@ -1885,6 +1920,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> TeamResponse:
+         # noqa: E501
 
         _param = self._update_serialize(
             id=id,
@@ -1926,6 +1962,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[TeamResponse]:
+         # noqa: E501
 
         _param = self._update_serialize(
             id=id,
@@ -1967,6 +2004,7 @@ class TeamControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._update_serialize(
             id=id,

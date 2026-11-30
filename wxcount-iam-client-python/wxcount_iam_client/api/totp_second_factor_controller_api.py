@@ -1,3 +1,5 @@
+  # noqa: E501
+
 import warnings
 from pydantic import validate_call, Field, StrictFloat, StrictStr, StrictInt
 from typing import Any, Dict, List, Optional, Tuple, Union
@@ -33,6 +35,7 @@ class TotpSecondFactorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> None:
+         # noqa: E501
 
         _param = self._verify_serialize(
             totp_second_factor_request=totp_second_factor_request,
@@ -72,6 +75,7 @@ class TotpSecondFactorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[None]:
+         # noqa: E501
 
         _param = self._verify_serialize(
             totp_second_factor_request=totp_second_factor_request,
@@ -111,6 +115,7 @@ class TotpSecondFactorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._verify_serialize(
             totp_second_factor_request=totp_second_factor_request,

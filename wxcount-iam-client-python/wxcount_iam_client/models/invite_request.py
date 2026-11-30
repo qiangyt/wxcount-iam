@@ -1,6 +1,8 @@
+  # noqa: E501
+
 from __future__ import annotations
 import pprint
-import re
+import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field, StrictStr
@@ -11,7 +13,7 @@ from typing_extensions import Self
 from pydantic_core import to_jsonable_python
 
 class InviteRequest(BaseModel):
-
+     # noqa: E501
     email: Annotated[str, Field(min_length=1, strict=True)]
     team_id: StrictStr = Field(alias="teamId")
     __properties: ClassVar[List[str]] = ["email", "teamId"]

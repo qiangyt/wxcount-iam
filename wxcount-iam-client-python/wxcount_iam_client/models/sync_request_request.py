@@ -1,6 +1,8 @@
+  # noqa: E501
+
 from __future__ import annotations
 import pprint
-import re
+import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field, StrictStr
@@ -10,7 +12,7 @@ from typing_extensions import Self
 from pydantic_core import to_jsonable_python
 
 class SyncRequestRequest(BaseModel):
-
+     # noqa: E501
     scope: Optional[StrictStr] = None
     tenant_code: Optional[StrictStr] = Field(default=None, alias="tenantCode")
     __properties: ClassVar[List[str]] = ["scope", "tenantCode"]

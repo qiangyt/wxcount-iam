@@ -1,6 +1,8 @@
+  # noqa: E501
+
 from __future__ import annotations
 import pprint
-import re
+import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field, StrictStr, field_validator
@@ -10,7 +12,7 @@ from typing_extensions import Self
 from pydantic_core import to_jsonable_python
 
 class UserInfoResponse(BaseModel):
-
+     # noqa: E501
     avatar_url: Optional[StrictStr] = Field(default=None, alias="avatarUrl")
     display_name: Optional[StrictStr] = Field(default=None, alias="displayName")
     owner_team_id: Optional[StrictStr] = Field(default=None, alias="ownerTeamId")

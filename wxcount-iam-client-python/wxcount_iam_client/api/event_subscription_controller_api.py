@@ -1,3 +1,5 @@
+  # noqa: E501
+
 import warnings
 from pydantic import validate_call, Field, StrictFloat, StrictStr, StrictInt
 from typing import Any, Dict, List, Optional, Tuple, Union
@@ -35,6 +37,7 @@ class EventSubscriptionControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> EventSubscriptionResponse:
+         # noqa: E501
 
         _param = self._register_serialize(
             event_subscription_request=event_subscription_request,
@@ -74,6 +77,7 @@ class EventSubscriptionControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[EventSubscriptionResponse]:
+         # noqa: E501
 
         _param = self._register_serialize(
             event_subscription_request=event_subscription_request,
@@ -113,6 +117,7 @@ class EventSubscriptionControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._register_serialize(
             event_subscription_request=event_subscription_request,
@@ -212,6 +217,7 @@ class EventSubscriptionControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> None:
+         # noqa: E501
 
         _param = self._unregister_serialize(
             callback_url=callback_url,
@@ -251,6 +257,7 @@ class EventSubscriptionControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[None]:
+         # noqa: E501
 
         _param = self._unregister_serialize(
             callback_url=callback_url,
@@ -290,6 +297,7 @@ class EventSubscriptionControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._unregister_serialize(
             callback_url=callback_url,

@@ -1,3 +1,5 @@
+  # noqa: E501
+
 import warnings
 from pydantic import validate_call, Field, StrictFloat, StrictStr, StrictInt
 from typing import Any, Dict, List, Optional, Tuple, Union
@@ -33,6 +35,7 @@ class ClientControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> List[ClientListResponse]:
+         # noqa: E501
 
         _param = self._list_oauth2_clients_serialize(
             _request_auth=_request_auth,
@@ -70,6 +73,7 @@ class ClientControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[List[ClientListResponse]]:
+         # noqa: E501
 
         _param = self._list_oauth2_clients_serialize(
             _request_auth=_request_auth,
@@ -107,6 +111,7 @@ class ClientControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._list_oauth2_clients_serialize(
             _request_auth=_request_auth,

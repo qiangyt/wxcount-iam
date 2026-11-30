@@ -1,3 +1,5 @@
+  # noqa: E501
+
 import warnings
 from pydantic import validate_call, Field, StrictFloat, StrictStr, StrictInt
 from typing import Any, Dict, List, Optional, Tuple, Union
@@ -34,6 +36,7 @@ class PlatformOAuth2ClientControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> OAuth2ClientResponse:
+         # noqa: E501
 
         _param = self._upsert_o_auth2_client_serialize(
             upsert_o_auth2_client_request=upsert_o_auth2_client_request,
@@ -74,6 +77,7 @@ class PlatformOAuth2ClientControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[OAuth2ClientResponse]:
+         # noqa: E501
 
         _param = self._upsert_o_auth2_client_serialize(
             upsert_o_auth2_client_request=upsert_o_auth2_client_request,
@@ -114,6 +118,7 @@ class PlatformOAuth2ClientControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._upsert_o_auth2_client_serialize(
             upsert_o_auth2_client_request=upsert_o_auth2_client_request,

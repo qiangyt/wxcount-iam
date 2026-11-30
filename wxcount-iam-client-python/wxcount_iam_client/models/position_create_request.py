@@ -1,6 +1,8 @@
+  # noqa: E501
+
 from __future__ import annotations
 import pprint
-import re
+import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field
@@ -11,7 +13,7 @@ from typing_extensions import Self
 from pydantic_core import to_jsonable_python
 
 class PositionCreateRequest(BaseModel):
-
+     # noqa: E501
     code: Annotated[str, Field(min_length=0, strict=True, max_length=64)]
     description: Optional[Annotated[str, Field(min_length=0, strict=True, max_length=65535)]] = None
     name: Annotated[str, Field(min_length=0, strict=True, max_length=255)]

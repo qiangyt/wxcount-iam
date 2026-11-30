@@ -1,6 +1,8 @@
+  # noqa: E501
+
 from __future__ import annotations
 import pprint
-import re
+import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field, StrictInt, StrictStr
@@ -10,7 +12,7 @@ from typing_extensions import Self
 from pydantic_core import to_jsonable_python
 
 class OAuth2ClientResponse(BaseModel):
-
+     # noqa: E501
     access_token_ttl_seconds: Optional[StrictInt] = Field(default=None, alias="accessTokenTtlSeconds")
     client_id: Optional[StrictStr] = Field(default=None, alias="clientId")
     client_name: Optional[StrictStr] = Field(default=None, alias="clientName")

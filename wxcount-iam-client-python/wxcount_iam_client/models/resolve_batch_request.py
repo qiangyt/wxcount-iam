@@ -1,6 +1,8 @@
+  # noqa: E501
+
 from __future__ import annotations
 import pprint
-import re
+import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator
@@ -12,7 +14,7 @@ from typing_extensions import Self
 from pydantic_core import to_jsonable_python
 
 class ResolveBatchRequest(BaseModel):
-
+     # noqa: E501
     checks: Annotated[List[ResolveCheck], Field(min_length=0, max_length=500)]
     subject_user_id: Annotated[str, Field(min_length=1, strict=True)] = Field(alias="subjectUserId")
     tenant_code: Annotated[str, Field(min_length=1, strict=True)] = Field(alias="tenantCode")

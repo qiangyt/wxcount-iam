@@ -1,6 +1,8 @@
+  # noqa: E501
+
 from __future__ import annotations
 import pprint
-import re
+import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field, StrictStr, field_validator
@@ -10,7 +12,7 @@ from typing_extensions import Self
 from pydantic_core import to_jsonable_python
 
 class ClientListResponse(BaseModel):
-
+     # noqa: E501
     client_id: Optional[StrictStr] = Field(default=None, alias="clientId")
     id: Optional[StrictStr] = None
     name: Optional[StrictStr] = None

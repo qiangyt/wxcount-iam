@@ -1,3 +1,5 @@
+  # noqa: E501
+
 import warnings
 from pydantic import validate_call, Field, StrictFloat, StrictStr, StrictInt
 from typing import Any, Dict, List, Optional, Tuple, Union
@@ -42,6 +44,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> None:
+         # noqa: E501
 
         _param = self._acl_batch_serialize(
             acl_batch_request=acl_batch_request,
@@ -81,6 +84,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[None]:
+         # noqa: E501
 
         _param = self._acl_batch_serialize(
             acl_batch_request=acl_batch_request,
@@ -120,6 +124,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._acl_batch_serialize(
             acl_batch_request=acl_batch_request,
@@ -217,6 +222,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> None:
+         # noqa: E501
 
         _param = self._acl_clear_serialize(
             scope_resource_type=scope_resource_type,
@@ -266,6 +272,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[None]:
+         # noqa: E501
 
         _param = self._acl_clear_serialize(
             scope_resource_type=scope_resource_type,
@@ -315,6 +322,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._acl_clear_serialize(
             scope_resource_type=scope_resource_type,
@@ -425,6 +433,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RoleResponse:
+         # noqa: E501
 
         _param = self._acl_create_role_serialize(
             role_create_request=role_create_request,
@@ -464,6 +473,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[RoleResponse]:
+         # noqa: E501
 
         _param = self._acl_create_role_serialize(
             role_create_request=role_create_request,
@@ -503,6 +513,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._acl_create_role_serialize(
             role_create_request=role_create_request,
@@ -602,6 +613,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> None:
+         # noqa: E501
 
         _param = self._acl_delete_role_serialize(
             id=id,
@@ -641,6 +653,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[None]:
+         # noqa: E501
 
         _param = self._acl_delete_role_serialize(
             id=id,
@@ -680,6 +693,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._acl_delete_role_serialize(
             id=id,
@@ -759,6 +773,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> None:
+         # noqa: E501
 
         _param = self._acl_deny_serialize(
             acl_deny_request=acl_deny_request,
@@ -798,6 +813,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[None]:
+         # noqa: E501
 
         _param = self._acl_deny_serialize(
             acl_deny_request=acl_deny_request,
@@ -837,6 +853,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._acl_deny_serialize(
             acl_deny_request=acl_deny_request,
@@ -929,6 +946,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> None:
+         # noqa: E501
 
         _param = self._acl_grant_serialize(
             acl_grant_request=acl_grant_request,
@@ -968,6 +986,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[None]:
+         # noqa: E501
 
         _param = self._acl_grant_serialize(
             acl_grant_request=acl_grant_request,
@@ -1007,6 +1026,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._acl_grant_serialize(
             acl_grant_request=acl_grant_request,
@@ -1102,6 +1122,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> List[AclEntryResponse]:
+         # noqa: E501
 
         _param = self._acl_list_entries_serialize(
             resource_type=resource_type,
@@ -1147,6 +1168,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[List[AclEntryResponse]]:
+         # noqa: E501
 
         _param = self._acl_list_entries_serialize(
             resource_type=resource_type,
@@ -1192,6 +1214,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._acl_list_entries_serialize(
             resource_type=resource_type,
@@ -1296,6 +1319,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> List[RoleResponse]:
+         # noqa: E501
 
         _param = self._acl_list_roles_serialize(
             _request_auth=_request_auth,
@@ -1333,6 +1357,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[List[RoleResponse]]:
+         # noqa: E501
 
         _param = self._acl_list_roles_serialize(
             _request_auth=_request_auth,
@@ -1370,6 +1395,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._acl_list_roles_serialize(
             _request_auth=_request_auth,
@@ -1454,6 +1480,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> AclResolveResponse:
+         # noqa: E501
 
         _param = self._acl_resolve_serialize(
             resource_type=resource_type,
@@ -1499,6 +1526,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[AclResolveResponse]:
+         # noqa: E501
 
         _param = self._acl_resolve_serialize(
             resource_type=resource_type,
@@ -1544,6 +1572,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._acl_resolve_serialize(
             resource_type=resource_type,
@@ -1650,6 +1679,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> None:
+         # noqa: E501
 
         _param = self._acl_update_role_permissions_serialize(
             id=id,
@@ -1691,6 +1721,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[None]:
+         # noqa: E501
 
         _param = self._acl_update_role_permissions_serialize(
             id=id,
@@ -1732,6 +1763,7 @@ class AclControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._acl_update_role_permissions_serialize(
             id=id,

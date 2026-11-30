@@ -1,3 +1,5 @@
+  # noqa: E501
+
 import warnings
 from pydantic import validate_call, Field, StrictFloat, StrictStr, StrictInt
 from typing import Any, Dict, List, Optional, Tuple, Union
@@ -36,6 +38,7 @@ class IdpLoginControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> object:
+         # noqa: E501
 
         _param = self._login_serialize(
             idp_login_request=idp_login_request,
@@ -75,6 +78,7 @@ class IdpLoginControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[object]:
+         # noqa: E501
 
         _param = self._login_serialize(
             idp_login_request=idp_login_request,
@@ -114,6 +118,7 @@ class IdpLoginControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._login_serialize(
             idp_login_request=idp_login_request,
@@ -213,6 +218,7 @@ class IdpLoginControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> str:
+         # noqa: E501
 
         _param = self._login_page_serialize(
             csrf_token=csrf_token,
@@ -252,6 +258,7 @@ class IdpLoginControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[str]:
+         # noqa: E501
 
         _param = self._login_page_serialize(
             csrf_token=csrf_token,
@@ -291,6 +298,7 @@ class IdpLoginControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._login_page_serialize(
             csrf_token=csrf_token,

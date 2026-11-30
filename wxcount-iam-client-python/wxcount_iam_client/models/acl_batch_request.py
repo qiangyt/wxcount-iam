@@ -1,6 +1,8 @@
+  # noqa: E501
+
 from __future__ import annotations
 import pprint
-import re
+import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field
@@ -12,7 +14,7 @@ from typing_extensions import Self
 from pydantic_core import to_jsonable_python
 
 class AclBatchRequest(BaseModel):
-
+     # noqa: E501
     operations: Annotated[List[AclBatchOperation], Field(min_length=1)]
     __properties: ClassVar[List[str]] = ["operations"]
 

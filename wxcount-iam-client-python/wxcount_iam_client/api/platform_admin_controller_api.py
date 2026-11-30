@@ -1,3 +1,5 @@
+  # noqa: E501
+
 import warnings
 from pydantic import validate_call, Field, StrictFloat, StrictStr, StrictInt
 from typing import Any, Dict, List, Optional, Tuple, Union
@@ -37,6 +39,7 @@ class PlatformAdminControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> AdminResponse:
+         # noqa: E501
 
         _param = self._create1_serialize(
             create_admin_request=create_admin_request,
@@ -76,6 +79,7 @@ class PlatformAdminControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[AdminResponse]:
+         # noqa: E501
 
         _param = self._create1_serialize(
             create_admin_request=create_admin_request,
@@ -115,6 +119,7 @@ class PlatformAdminControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._create1_serialize(
             create_admin_request=create_admin_request,
@@ -214,6 +219,7 @@ class PlatformAdminControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> None:
+         # noqa: E501
 
         _param = self._disable1_serialize(
             id=id,
@@ -253,6 +259,7 @@ class PlatformAdminControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[None]:
+         # noqa: E501
 
         _param = self._disable1_serialize(
             id=id,
@@ -292,6 +299,7 @@ class PlatformAdminControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._disable1_serialize(
             id=id,
@@ -371,6 +379,7 @@ class PlatformAdminControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> None:
+         # noqa: E501
 
         _param = self._enable1_serialize(
             id=id,
@@ -410,6 +419,7 @@ class PlatformAdminControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[None]:
+         # noqa: E501
 
         _param = self._enable1_serialize(
             id=id,
@@ -449,6 +459,7 @@ class PlatformAdminControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._enable1_serialize(
             id=id,
@@ -527,6 +538,7 @@ class PlatformAdminControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> List[AdminResponse]:
+         # noqa: E501
 
         _param = self._list1_serialize(
             _request_auth=_request_auth,
@@ -564,6 +576,7 @@ class PlatformAdminControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[List[AdminResponse]]:
+         # noqa: E501
 
         _param = self._list1_serialize(
             _request_auth=_request_auth,
@@ -601,6 +614,7 @@ class PlatformAdminControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._list1_serialize(
             _request_auth=_request_auth,
@@ -683,6 +697,7 @@ class PlatformAdminControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> None:
+         # noqa: E501
 
         _param = self._reset_password_serialize(
             id=id,
@@ -724,6 +739,7 @@ class PlatformAdminControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[None]:
+         # noqa: E501
 
         _param = self._reset_password_serialize(
             id=id,
@@ -765,6 +781,7 @@ class PlatformAdminControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._reset_password_serialize(
             id=id,

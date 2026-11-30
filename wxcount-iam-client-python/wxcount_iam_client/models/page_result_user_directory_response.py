@@ -1,6 +1,8 @@
+  # noqa: E501
+
 from __future__ import annotations
 import pprint
-import re
+import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field, StrictBool, StrictInt
@@ -11,7 +13,7 @@ from typing_extensions import Self
 from pydantic_core import to_jsonable_python
 
 class PageResultUserDirectoryResponse(BaseModel):
-
+     # noqa: E501
     content: Optional[List[UserDirectoryResponse]] = None
     has_next: Optional[StrictBool] = Field(default=None, alias="hasNext")
     has_previous: Optional[StrictBool] = Field(default=None, alias="hasPrevious")

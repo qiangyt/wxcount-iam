@@ -1,3 +1,5 @@
+  # noqa: E501
+
 import warnings
 from pydantic import validate_call, Field, StrictFloat, StrictStr, StrictInt
 from typing import Any, Dict, List, Optional, Tuple, Union
@@ -32,6 +34,7 @@ class GlobalErrorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ErrorResponse:
+         # noqa: E501
 
         _param = self._handle_error_serialize(
             _request_auth=_request_auth,
@@ -69,6 +72,7 @@ class GlobalErrorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[ErrorResponse]:
+         # noqa: E501
 
         _param = self._handle_error_serialize(
             _request_auth=_request_auth,
@@ -106,6 +110,7 @@ class GlobalErrorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._handle_error_serialize(
             _request_auth=_request_auth,
@@ -186,6 +191,7 @@ class GlobalErrorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ErrorResponse:
+         # noqa: E501
 
         _param = self._handle_error1_serialize(
             _request_auth=_request_auth,
@@ -223,6 +229,7 @@ class GlobalErrorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[ErrorResponse]:
+         # noqa: E501
 
         _param = self._handle_error1_serialize(
             _request_auth=_request_auth,
@@ -260,6 +267,7 @@ class GlobalErrorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._handle_error1_serialize(
             _request_auth=_request_auth,
@@ -340,6 +348,7 @@ class GlobalErrorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ErrorResponse:
+         # noqa: E501
 
         _param = self._handle_error2_serialize(
             _request_auth=_request_auth,
@@ -377,6 +386,7 @@ class GlobalErrorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[ErrorResponse]:
+         # noqa: E501
 
         _param = self._handle_error2_serialize(
             _request_auth=_request_auth,
@@ -414,6 +424,7 @@ class GlobalErrorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._handle_error2_serialize(
             _request_auth=_request_auth,
@@ -494,6 +505,7 @@ class GlobalErrorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ErrorResponse:
+         # noqa: E501
 
         _param = self._handle_error3_serialize(
             _request_auth=_request_auth,
@@ -531,6 +543,7 @@ class GlobalErrorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[ErrorResponse]:
+         # noqa: E501
 
         _param = self._handle_error3_serialize(
             _request_auth=_request_auth,
@@ -568,6 +581,7 @@ class GlobalErrorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._handle_error3_serialize(
             _request_auth=_request_auth,
@@ -648,6 +662,7 @@ class GlobalErrorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ErrorResponse:
+         # noqa: E501
 
         _param = self._handle_error4_serialize(
             _request_auth=_request_auth,
@@ -685,6 +700,7 @@ class GlobalErrorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[ErrorResponse]:
+         # noqa: E501
 
         _param = self._handle_error4_serialize(
             _request_auth=_request_auth,
@@ -722,6 +738,7 @@ class GlobalErrorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._handle_error4_serialize(
             _request_auth=_request_auth,
@@ -802,6 +819,7 @@ class GlobalErrorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ErrorResponse:
+         # noqa: E501
 
         _param = self._handle_error5_serialize(
             _request_auth=_request_auth,
@@ -839,6 +857,7 @@ class GlobalErrorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[ErrorResponse]:
+         # noqa: E501
 
         _param = self._handle_error5_serialize(
             _request_auth=_request_auth,
@@ -876,6 +895,7 @@ class GlobalErrorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._handle_error5_serialize(
             _request_auth=_request_auth,
@@ -956,6 +976,7 @@ class GlobalErrorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ErrorResponse:
+         # noqa: E501
 
         _param = self._handle_error6_serialize(
             _request_auth=_request_auth,
@@ -993,6 +1014,7 @@ class GlobalErrorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[ErrorResponse]:
+         # noqa: E501
 
         _param = self._handle_error6_serialize(
             _request_auth=_request_auth,
@@ -1030,6 +1052,7 @@ class GlobalErrorControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._handle_error6_serialize(
             _request_auth=_request_auth,

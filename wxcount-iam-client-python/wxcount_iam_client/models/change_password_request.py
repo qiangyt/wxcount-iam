@@ -1,6 +1,8 @@
+  # noqa: E501
+
 from __future__ import annotations
 import pprint
-import re
+import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field
@@ -11,7 +13,7 @@ from typing_extensions import Self
 from pydantic_core import to_jsonable_python
 
 class ChangePasswordRequest(BaseModel):
-
+     # noqa: E501
     current_password: Annotated[str, Field(min_length=1, strict=True)] = Field(alias="currentPassword")
     new_password: Annotated[str, Field(min_length=1, strict=True)] = Field(alias="newPassword")
     __properties: ClassVar[List[str]] = ["currentPassword", "newPassword"]

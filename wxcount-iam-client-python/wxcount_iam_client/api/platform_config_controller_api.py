@@ -1,3 +1,5 @@
+  # noqa: E501
+
 import warnings
 from pydantic import validate_call, Field, StrictFloat, StrictStr, StrictInt
 from typing import Any, Dict, List, Optional, Tuple, Union
@@ -35,6 +37,7 @@ class PlatformConfigControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> List[PlatformConfigResponse]:
+         # noqa: E501
 
         _param = self._list_endpoint1_serialize(
             _request_auth=_request_auth,
@@ -72,6 +75,7 @@ class PlatformConfigControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[List[PlatformConfigResponse]]:
+         # noqa: E501
 
         _param = self._list_endpoint1_serialize(
             _request_auth=_request_auth,
@@ -109,6 +113,7 @@ class PlatformConfigControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._list_endpoint1_serialize(
             _request_auth=_request_auth,
@@ -191,6 +196,7 @@ class PlatformConfigControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> PlatformConfigResponse:
+         # noqa: E501
 
         _param = self._update_endpoint_serialize(
             config_key=config_key,
@@ -232,6 +238,7 @@ class PlatformConfigControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[PlatformConfigResponse]:
+         # noqa: E501
 
         _param = self._update_endpoint_serialize(
             config_key=config_key,
@@ -273,6 +280,7 @@ class PlatformConfigControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._update_endpoint_serialize(
             config_key=config_key,

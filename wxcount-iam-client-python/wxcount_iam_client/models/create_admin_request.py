@@ -1,6 +1,8 @@
+  # noqa: E501
+
 from __future__ import annotations
 import pprint
-import re
+import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator
@@ -11,7 +13,7 @@ from typing_extensions import Self
 from pydantic_core import to_jsonable_python
 
 class CreateAdminRequest(BaseModel):
-
+     # noqa: E501
     email: Annotated[str, Field(min_length=0, strict=True, max_length=255)]
     password: Annotated[str, Field(min_length=8, strict=True, max_length=128)]
     role: Annotated[str, Field(strict=True)]

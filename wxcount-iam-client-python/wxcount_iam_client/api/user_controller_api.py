@@ -1,3 +1,5 @@
+  # noqa: E501
+
 import warnings
 from pydantic import validate_call, Field, StrictFloat, StrictStr, StrictInt
 from typing import Any, Dict, List, Optional, Tuple, Union
@@ -44,6 +46,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> None:
+         # noqa: E501
 
         _param = self._delete_user_serialize(
             id=id,
@@ -83,6 +86,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[None]:
+         # noqa: E501
 
         _param = self._delete_user_serialize(
             id=id,
@@ -122,6 +126,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._delete_user_serialize(
             id=id,
@@ -201,6 +206,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> UserDirectoryResponse:
+         # noqa: E501
 
         _param = self._get2_serialize(
             id=id,
@@ -240,6 +246,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[UserDirectoryResponse]:
+         # noqa: E501
 
         _param = self._get2_serialize(
             id=id,
@@ -279,6 +286,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._get2_serialize(
             id=id,
@@ -365,6 +373,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RegisterResponse:
+         # noqa: E501
 
         _param = self._invite_accept_serialize(
             invite_accept_request=invite_accept_request,
@@ -404,6 +413,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[RegisterResponse]:
+         # noqa: E501
 
         _param = self._invite_accept_serialize(
             invite_accept_request=invite_accept_request,
@@ -443,6 +453,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._invite_accept_serialize(
             invite_accept_request=invite_accept_request,
@@ -542,6 +553,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> Dict[str, str]:
+         # noqa: E501
 
         _param = self._invite_endpoint_serialize(
             invite_request=invite_request,
@@ -581,6 +593,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[Dict[str, str]]:
+         # noqa: E501
 
         _param = self._invite_endpoint_serialize(
             invite_request=invite_request,
@@ -620,6 +633,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._invite_endpoint_serialize(
             invite_request=invite_request,
@@ -722,6 +736,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> PageResultUserDirectoryResponse:
+         # noqa: E501
 
         _param = self._list2_serialize(
             keyword=keyword,
@@ -767,6 +782,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[PageResultUserDirectoryResponse]:
+         # noqa: E501
 
         _param = self._list2_serialize(
             keyword=keyword,
@@ -812,6 +828,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._list2_serialize(
             keyword=keyword,
@@ -916,6 +933,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> MyPermissionsResponse:
+         # noqa: E501
 
         _param = self._my_permissions_serialize(
             _request_auth=_request_auth,
@@ -953,6 +971,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[MyPermissionsResponse]:
+         # noqa: E501
 
         _param = self._my_permissions_serialize(
             _request_auth=_request_auth,
@@ -990,6 +1009,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._my_permissions_serialize(
             _request_auth=_request_auth,
@@ -1071,6 +1091,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RegisterResponse:
+         # noqa: E501
 
         _param = self._register_endpoint_serialize(
             register_request=register_request,
@@ -1110,6 +1131,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[RegisterResponse]:
+         # noqa: E501
 
         _param = self._register_endpoint_serialize(
             register_request=register_request,
@@ -1149,6 +1171,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._register_endpoint_serialize(
             register_request=register_request,
@@ -1248,6 +1271,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ResetPasswordResponse:
+         # noqa: E501
 
         _param = self._reset_password_endpoint_serialize(
             id=id,
@@ -1287,6 +1311,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[ResetPasswordResponse]:
+         # noqa: E501
 
         _param = self._reset_password_endpoint_serialize(
             id=id,
@@ -1326,6 +1351,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._reset_password_endpoint_serialize(
             id=id,
@@ -1413,6 +1439,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> None:
+         # noqa: E501
 
         _param = self._update_status_serialize(
             id=id,
@@ -1454,6 +1481,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[None]:
+         # noqa: E501
 
         _param = self._update_status_serialize(
             id=id,
@@ -1495,6 +1523,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._update_status_serialize(
             id=id,
@@ -1591,6 +1620,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> UserInfoResponse:
+         # noqa: E501
 
         _param = self._userinfo_serialize(
             _request_auth=_request_auth,
@@ -1628,6 +1658,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[UserInfoResponse]:
+         # noqa: E501
 
         _param = self._userinfo_serialize(
             _request_auth=_request_auth,
@@ -1665,6 +1696,7 @@ class UserControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._userinfo_serialize(
             _request_auth=_request_auth,

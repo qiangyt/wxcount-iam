@@ -1,6 +1,8 @@
+  # noqa: E501
+
 from __future__ import annotations
 import pprint
-import re
+import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field, StrictBool, StrictStr, field_validator
@@ -11,7 +13,7 @@ from typing_extensions import Self
 from pydantic_core import to_jsonable_python
 
 class UserDirectoryResponse(BaseModel):
-
+     # noqa: E501
     display_name: Optional[StrictStr] = Field(default=None, alias="displayName")
     id: Optional[StrictStr] = None
     is_admin: Optional[StrictBool] = Field(default=None, alias="isAdmin")

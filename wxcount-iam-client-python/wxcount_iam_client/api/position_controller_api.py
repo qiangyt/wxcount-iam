@@ -1,3 +1,5 @@
+  # noqa: E501
+
 import warnings
 from pydantic import validate_call, Field, StrictFloat, StrictStr, StrictInt
 from typing import Any, Dict, List, Optional, Tuple, Union
@@ -38,6 +40,7 @@ class PositionControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> PositionResponse:
+         # noqa: E501
 
         _param = self._create_endpoint_serialize(
             position_create_request=position_create_request,
@@ -77,6 +80,7 @@ class PositionControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[PositionResponse]:
+         # noqa: E501
 
         _param = self._create_endpoint_serialize(
             position_create_request=position_create_request,
@@ -116,6 +120,7 @@ class PositionControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._create_endpoint_serialize(
             position_create_request=position_create_request,
@@ -215,6 +220,7 @@ class PositionControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> None:
+         # noqa: E501
 
         _param = self._delete_endpoint_serialize(
             id=id,
@@ -254,6 +260,7 @@ class PositionControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[None]:
+         # noqa: E501
 
         _param = self._delete_endpoint_serialize(
             id=id,
@@ -293,6 +300,7 @@ class PositionControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._delete_endpoint_serialize(
             id=id,
@@ -372,6 +380,7 @@ class PositionControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> PositionResponse:
+         # noqa: E501
 
         _param = self._get_by_id_serialize(
             id=id,
@@ -411,6 +420,7 @@ class PositionControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[PositionResponse]:
+         # noqa: E501
 
         _param = self._get_by_id_serialize(
             id=id,
@@ -450,6 +460,7 @@ class PositionControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._get_by_id_serialize(
             id=id,
@@ -538,6 +549,7 @@ class PositionControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> PageResultPositionResponse:
+         # noqa: E501
 
         _param = self._list1_serialize(
             keyword=keyword,
@@ -581,6 +593,7 @@ class PositionControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[PageResultPositionResponse]:
+         # noqa: E501
 
         _param = self._list1_serialize(
             keyword=keyword,
@@ -624,6 +637,7 @@ class PositionControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._list1_serialize(
             keyword=keyword,
@@ -724,6 +738,7 @@ class PositionControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> PositionResponse:
+         # noqa: E501
 
         _param = self._update_endpoint1_serialize(
             id=id,
@@ -765,6 +780,7 @@ class PositionControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> ApiResponse[PositionResponse]:
+         # noqa: E501
 
         _param = self._update_endpoint1_serialize(
             id=id,
@@ -806,6 +822,7 @@ class PositionControllerApi:
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
     ) -> RESTResponseType:
+         # noqa: E501
 
         _param = self._update_endpoint1_serialize(
             id=id,

@@ -1,6 +1,8 @@
+  # noqa: E501
+
 from __future__ import annotations
 import pprint
-import re
+import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field, StrictStr
@@ -10,7 +12,7 @@ from typing_extensions import Self
 from pydantic_core import to_jsonable_python
 
 class IdpLoginRequest(BaseModel):
-
+     # noqa: E501
     identifier: Optional[StrictStr] = None
     password: Optional[StrictStr] = None
     tenant_code: Optional[StrictStr] = Field(default=None, alias="tenantCode")

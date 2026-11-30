@@ -1,6 +1,8 @@
+  # noqa: E501
+
 from __future__ import annotations
 import pprint
-import re
+import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field, StrictStr
@@ -10,7 +12,7 @@ from typing_extensions import Self
 from pydantic_core import to_jsonable_python
 
 class CsrfToken(BaseModel):
-
+     # noqa: E501
     header_name: Optional[StrictStr] = Field(default=None, alias="headerName")
     parameter_name: Optional[StrictStr] = Field(default=None, alias="parameterName")
     token: Optional[StrictStr] = None

@@ -1,6 +1,8 @@
+  # noqa: E501
+
 from __future__ import annotations
 import pprint
-import re
+import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field, StrictBool, StrictStr
@@ -10,7 +12,7 @@ from typing_extensions import Self
 from pydantic_core import to_jsonable_python
 
 class MemberResponse(BaseModel):
-
+     # noqa: E501
     display_name: Optional[StrictStr] = Field(default=None, alias="displayName")
     is_primary: Optional[StrictBool] = Field(default=None, alias="isPrimary")
     position_code: Optional[StrictStr] = Field(default=None, alias="positionCode")

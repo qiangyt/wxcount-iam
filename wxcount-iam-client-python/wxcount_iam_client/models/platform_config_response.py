@@ -1,6 +1,8 @@
+  # noqa: E501
+
 from __future__ import annotations
 import pprint
-import re
+import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field, StrictInt, StrictStr
@@ -11,7 +13,7 @@ from typing_extensions import Self
 from pydantic_core import to_jsonable_python
 
 class PlatformConfigResponse(BaseModel):
-
+     # noqa: E501
     config_key: Optional[StrictStr] = Field(default=None, alias="configKey")
     config_value: Optional[JsonNode] = Field(default=None, alias="configValue")
     description: Optional[StrictStr] = None

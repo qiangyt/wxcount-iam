@@ -1,6 +1,8 @@
+  # noqa: E501
+
 from __future__ import annotations
 import pprint
-import re
+import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator
@@ -11,7 +13,7 @@ from typing_extensions import Self
 from pydantic_core import to_jsonable_python
 
 class AclGrantRequest(BaseModel):
-
+     # noqa: E501
     resource_id: Annotated[str, Field(strict=True)] = Field(alias="resourceId")
     resource_type: Annotated[str, Field(strict=True)] = Field(alias="resourceType")
     role_id: Annotated[str, Field(strict=True)] = Field(alias="roleId")

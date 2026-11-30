@@ -1,6 +1,8 @@
+  # noqa: E501
+
 from __future__ import annotations
 import pprint
-import re
+import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator
@@ -11,7 +13,7 @@ from typing_extensions import Self
 from pydantic_core import to_jsonable_python
 
 class EvictAclCacheRequest(BaseModel):
-
+     # noqa: E501
     tenant_code: Annotated[str, Field(min_length=1, strict=True)] = Field(alias="tenantCode")
     __properties: ClassVar[List[str]] = ["tenantCode"]
 
